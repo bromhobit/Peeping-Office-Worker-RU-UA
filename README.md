@@ -1,6 +1,6 @@
 # Peeping Office Worker · RU + UA
 
-**[Скачать перевод / Завантажити переклад · ZIP, 8,3 МБ](https://github.com/bromhobit/Peeping-Office-Worker-RU-UA/releases/download/v0.2.0/Peeping-Office-Worker-RU-UA-27495499.zip)** · [Релизы / Релізи](https://github.com/bromhobit/Peeping-Office-Worker-RU-UA/releases) · [Сообщить об ошибке / Повідомити про помилку](https://github.com/bromhobit/Peeping-Office-Worker-RU-UA/issues/new/choose)
+**[Скачать перевод / Завантажити переклад](https://github.com/bromhobit/Peeping-Office-Worker-RU-UA/releases)** · [Сообщить об ошибке / Повідомити про помилку](https://github.com/bromhobit/Peeping-Office-Worker-RU-UA/issues/new/choose)
 
 Неофициальный перевод полной версии [Peeping Office Worker в Steam](https://store.steampowered.com/app/3651540/).  
 Неофіційна локалізація повної версії гри. **Steam build 27495499 · Windows / Steam Deck · Бета**
@@ -25,7 +25,7 @@ PeepingHG2_Data/StreamingAssets/aa/StandaloneWindows64/
 ## 🇷🇺 Установка
 
 1. Закройте игру. На Steam Deck перейдите в режим рабочего стола.
-2. Скачайте **ZIP по ссылке вверху** и распакуйте его в отдельную папку. В архиве **Code → Download ZIP** нет файлов перевода.
+2. В последнем релизе откройте **Assets**, скачайте ZIP с названием **Peeping-Office-Worker-RU-UA** и распакуйте его в отдельную папку. В архиве **Code → Download ZIP** нет файлов перевода.
 3. В библиотеке Steam откройте меню игры → **Управление → Просмотреть локальные файлы**. От папки с `PeepingHG2.exe` перейдите по пути выше.
 4. Скопируйте три исходных файла в безопасное место вне папки игры. Если имена не совпадают, проверьте версию игры. Для демоверсии перевод не подходит.
 5. Откройте тот же путь в распакованном архиве. Перенесите три файла `.bundle` в папку игры и подтвердите замену.
@@ -39,7 +39,7 @@ PeepingHG2_Data/StreamingAssets/aa/StandaloneWindows64/
 ## 🇺🇦 Встановлення
 
 1. Закрийте гру. На Steam Deck перейдіть у режим робочого столу.
-2. Завантажте **ZIP за посиланням угорі** й розпакуйте його в окрему папку. Архів **Code → Download ZIP** не містить перекладу.
+2. У найновішому релізі відкрийте **Assets**, завантажте ZIP з назвою **Peeping-Office-Worker-RU-UA** й розпакуйте його в окрему папку. Архів **Code → Download ZIP** не містить перекладу.
 3. У бібліотеці Steam відкрийте меню гри → **Керування → Переглянути локальні файли**. Від папки з `PeepingHG2.exe` перейдіть за вказаним вище шляхом.
 4. Збережіть копії трьох оригінальних файлів поза папкою гри. Якщо назви не збігаються, перевірте версію гри. Для демоверсії переклад не підходить.
 5. Відкрийте той самий шлях у розпакованому архіві. Скопіюйте три файли `.bundle` до папки гри й підтвердьте заміну.
