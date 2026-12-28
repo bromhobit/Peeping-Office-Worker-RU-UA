@@ -3,7 +3,7 @@
 **[Скачать перевод / Завантажити переклад](https://github.com/bromhobit/Peeping-Office-Worker-RU-UA/releases)** · [Сообщить об ошибке / Повідомити про помилку](https://github.com/bromhobit/Peeping-Office-Worker-RU-UA/issues/new/choose)
 
 Неофициальный перевод полной версии [Peeping Office Worker в Steam](https://store.steampowered.com/app/3651540/).  
-Неофіційна локалізація повної версії гри. **Steam build 27644501 · Windows / Linux · Бета**
+Неофіційна локалізація повної версії гри. **Steam build 27727616 · Windows / Linux · Бета**
 
 | Язык текста / Мова тексту | В меню игры / У меню гри |
 | --- | --- |
@@ -15,7 +15,7 @@
 <a id="ru"></a>
 ## Как установить перевод на Windows и Linux
 
-1. Закройте игру. На [странице релизов](https://github.com/bromhobit/Peeping-Office-Worker-RU-UA/releases) откройте **Assets** под последней версией. Скачайте архив **Peeping-Office-Worker-RU-UA-27644501.zip** и распакуйте его в отдельную папку.
+1. Закройте игру. На [странице релизов](https://github.com/bromhobit/Peeping-Office-Worker-RU-UA/releases) откройте **Assets** под последней версией. Скачайте архив **Peeping-Office-Worker-RU-UA-27727616.zip** и распакуйте его в отдельную папку.
 2. В библиотеке Steam нажмите правой кнопкой на **Peeping Office Worker** и выберите **Управление → Просмотреть локальные файлы**. Откроется папка с файлом `PeepingHG2.exe`.
 3. В папке игры откройте `PeepingHG2_Data → StreamingAssets → aa → StandaloneWindows64`. На Linux папка тоже называется **StandaloneWindows64**.
 4. Во втором окне откройте распакованный архив и пройдите по тому же пути. Внутри будут **три файла .bundle**.
@@ -31,7 +31,7 @@
 <a id="ua"></a>
 ## Як установити переклад на Windows і Linux
 
-1. Закрийте гру. На [сторінці релізів](https://github.com/bromhobit/Peeping-Office-Worker-RU-UA/releases) відкрийте **Assets** під останньою версією. Завантажте архів **Peeping-Office-Worker-RU-UA-27644501.zip** і розпакуйте його в окрему папку.
+1. Закрийте гру. На [сторінці релізів](https://github.com/bromhobit/Peeping-Office-Worker-RU-UA/releases) відкрийте **Assets** під останньою версією. Завантажте архів **Peeping-Office-Worker-RU-UA-27727616.zip** і розпакуйте його в окрему папку.
 2. У бібліотеці Steam клацніть правою кнопкою миші на **Peeping Office Worker** і виберіть **Керування → Переглянути локальні файли**. Відкриється папка з файлом `PeepingHG2.exe`.
 3. У папці гри відкрийте `PeepingHG2_Data → StreamingAssets → aa → StandaloneWindows64`. У Linux папка теж має назву **StandaloneWindows64**.
 4. У другому вікні відкрийте розпакований архів і перейдіть тим самим шляхом. Усередині будуть **три файли .bundle**.
